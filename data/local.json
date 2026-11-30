@@ -3449,6 +3449,67 @@
    "setting": ["Pavé"],
    "px": 1254,
    "story": ["A rhodium-plated choker of pavé American Diamond drops over a fringe of pearls, tied with a silk cord and tassel — with pavé jhumkas edged in pearls and a second pavé band to layer with it."]
+  },
+  {
+   "id": "DSC00014",
+   "t": "Ruby Floral Cluster Set",
+   "co": "sets",
+   "addedAt": "2026-11-30",
+   "type": "Set",
+   "plating": ["Gold"],
+   "stone": ["Ruby", "American Diamond"],
+   "setting": [],
+   "px": 1254,
+   "story": ["A gold-plated necklace of flowers — round simulated rubies in petals of marquise and round American Diamonds — with long cluster drop earrings to match."]
+  },
+  {
+   "id": "DSC00016",
+   "t": "Marjaan Coral Bangles and Ring",
+   "co": "wristwear",
+   "addedAt": "2026-11-30",
+   "type": "Bangle & Ring",
+   "plating": ["Gold"],
+   "stone": ["Coral"],
+   "setting": [],
+   "also": ["DSC00017", "DSC00018", "DSC00019"],
+   "px": 1254,
+   "story": ["A pair of gold-plated bangles, each set all round with a single row of round simulated coral (marjaan) in an open gallery, with a safety chain — and a half-eternity ring to match."]
+  },
+  {
+   "id": "DSC00011",
+   "t": "Ruby Halo Enamel Calligraphy Taweez",
+   "co": "lockets",
+   "addedAt": "2026-11-30",
+   "type": "Taweez",
+   "plating": ["Gold"],
+   "stone": ["Ruby"],
+   "setting": ["Halo"],
+   "px": 1254,
+   "story": ["A gold-plated oval taweez that opens on a hinge: flowing gold calligraphy on white enamel, framed in a halo of simulated rubies."]
+  },
+  {
+   "id": "DSC00012",
+   "t": "Ruby Halo Enamel Kufic Taweez",
+   "co": "lockets",
+   "addedAt": "2026-11-30",
+   "type": "Taweez",
+   "plating": ["Gold"],
+   "stone": ["Ruby"],
+   "setting": ["Halo"],
+   "px": 1254,
+   "story": ["A gold-plated oval taweez that opens on a hinge: angular gold calligraphy on white enamel, framed in a halo of simulated rubies."]
+  },
+  {
+   "id": "DSC00013",
+   "t": "Ruby Calligraphy Filigree Pendant",
+   "co": "lockets",
+   "addedAt": "2026-11-30",
+   "type": "Pendant",
+   "plating": ["Gold"],
+   "stone": ["Ruby", "American Diamond"],
+   "setting": ["Halo"],
+   "px": 1254,
+   "story": ["Calligraphy picked out in simulated rubies on a textured gold-plated oval, ringed with American Diamonds and an openwork filigree frame."]
   }
  ],
  "held": {

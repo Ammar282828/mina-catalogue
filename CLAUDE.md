@@ -340,6 +340,12 @@ The POS both houses share is **taheri-shop** (`~/Projects/taheri-shop`); read it
   - **Two more sets, 2026-11-23** (the owner's Drive files `IMG_6133.PNG`, 1024² on a maroon bust, and `IMG_2750-retouched.png`, 1086×1448 in
     the red box, cropped square on the set to 1254²): Gold Filigree Leaf Drop Set and Pearl Fringe Jhumka Choker Set (rhodium) in Sets, named
     off the photo; up first as branded drops like the batch above, to be hidden the same way once this build is live.
+  - **Shoot of 2026-11-30** (the owner's Drive folder of five folders, retouched 1254² PNGs; the camera's count restarted, DSC00011–19
+    checked free): a Ruby Floral Cluster Set (Sets, DSC00014); **Marjaan Coral Bangles and Ring** (Wristwear → Bangle & Ring Sets, a pair
+    and a ring, 00016 + `also` 00017–19; marjaan is coral, so `corals?` joined `GEMS` in stones.js and it reads "simulated coral"); and
+    the three "TAWEEZ" folders in Lockets — two hinged enamel taweez in a ruby halo (00011, 00012) and a ruby calligraphy pendant in a
+    filigree frame (00013). **The calligraphy was not read** (see Lockets below: never guess a verse): named by look until the owner says
+    what each says.
   - **Rings from Gemini renders (2026-09-23):** six renders in taheri-shop `output/imagegen/mina-catalogue-2026-09-23/`
     (its `final-manifest.json` names each source photo) → `ring-0N-….jpg`, **each its own piece** — three looked like
     Shopify rings (Ruby Wishbone, Azzura, Emerald Double Halo) and the owner said they are not the same.

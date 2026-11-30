@@ -17,7 +17,7 @@
  * `natural` in data/local.json and never pass through here (catalog.js `worded`).
  */
 
-const GEMS = 'rub(?:y|ies)|emeralds?|sapphires?|amethysts?|topaz(?:es)?|peridots?|opals?|citrines?|garnets?|aquamarines?|morganites?|tourmalines?|tanzanites?|spinels?|onyx';
+const GEMS = 'rub(?:y|ies)|emeralds?|sapphires?|amethysts?|topaz(?:es)?|peridots?|opals?|citrines?|garnets?|corals?|aquamarines?|morganites?|tourmalines?|tanzanites?|spinels?|onyx';
 // Words that may sit between "simulated" and the stone: intensity, cut, colour, cut
 // ("vivid 1-carat oval ruby", "emerald blue topaz", "pear-cut blue sapphire").
 const CUT = '(?:(?:\\d+(?:\\.\\d+)?\\s*-?\\s*(?:carat|ct)|oval|round|pear|cushion|princess|heart|marquise|trillion|square|baguette|emerald|octagon)(?:[\\s-]+(?:cut|shaped))?\\s+)?';
