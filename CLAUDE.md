@@ -346,6 +346,10 @@ The POS both houses share is **taheri-shop** (`~/Projects/taheri-shop`); read it
     the three "TAWEEZ" folders in Lockets — two hinged enamel taweez in a ruby halo (00011, 00012) and a ruby calligraphy pendant in a
     filigree frame (00013). **The calligraphy was not read** (see Lockets below: never guess a verse): named by look until the owner says
     what each says.
+  - **Bracelets of 2026-12-02** (the owner's Drive folder "bracelet 1–5", retouched 1254² PNGs on the maroon cloth, DSC00021–37
+    checked free): six rhodium-plated American Diamond bracelets in Wristwear → Bracelets, one per folder with its other photos in
+    `also` — except folder 5's DSC00034, a marquise wheat line that is not the round-stone twist of 00029/00031, made its own piece
+    (Marquise Wheat Line Bracelet). Each was checked against the catalogue's nearest look-alike: none repeats a piece.
   - **Rings from Gemini renders (2026-09-23):** six renders in taheri-shop `output/imagegen/mina-catalogue-2026-09-23/`
     (its `final-manifest.json` names each source photo) → `ring-0N-….jpg`, **each its own piece** — three looked like
     Shopify rings (Ruby Wishbone, Azzura, Emerald Double Halo) and the owner said they are not the same.

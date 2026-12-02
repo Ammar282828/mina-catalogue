@@ -3510,6 +3510,83 @@
    "setting": ["Halo"],
    "px": 1254,
    "story": ["Calligraphy picked out in simulated rubies on a textured gold-plated oval, ringed with American Diamonds and an openwork filigree frame."]
+  },
+  {
+   "id": "DSC00027",
+   "t": "Pavé Marquise and Circle Link Bracelet",
+   "co": "wristwear",
+   "addedAt": "2026-12-02",
+   "type": "Bracelet",
+   "plating": ["Rhodium"],
+   "stone": ["American Diamond"],
+   "setting": ["Pavé"],
+   "also": ["DSC00028"],
+   "px": 1254,
+   "story": ["A rhodium-plated bracelet of open pavé links — marquise shapes and small circles in turn, each set with American Diamonds — with a box clasp."]
+  },
+  {
+   "id": "DSC00035",
+   "t": "Pavé Flower Bar Line Bracelet",
+   "co": "wristwear",
+   "addedAt": "2026-12-02",
+   "type": "Bracelet",
+   "plating": ["Rhodium"],
+   "stone": ["American Diamond"],
+   "setting": ["Pavé"],
+   "also": ["DSC00036", "DSC00037"],
+   "px": 1254,
+   "story": ["A slim rhodium-plated line of American Diamond flower clusters, each joined to the next by a short pavé bar, with a box clasp."]
+  },
+  {
+   "id": "DSC00025",
+   "t": "Marquise Halo Line Bracelet",
+   "co": "wristwear",
+   "addedAt": "2026-12-02",
+   "type": "Bracelet",
+   "plating": ["Rhodium"],
+   "stone": ["American Diamond"],
+   "setting": ["Halo", "Pavé"],
+   "also": ["DSC00026"],
+   "px": 1254,
+   "story": ["A rhodium-plated line of marquise American Diamonds, each in its own pavé halo, linked end to end with a box clasp."]
+  },
+  {
+   "id": "DSC00021",
+   "t": "Solitaire and Clover Station Bracelet",
+   "co": "wristwear",
+   "addedAt": "2026-12-02",
+   "type": "Bracelet",
+   "plating": ["Rhodium"],
+   "stone": ["American Diamond"],
+   "setting": ["Solitaire"],
+   "also": ["DSC00022", "DSC00023", "DSC00024"],
+   "px": 1254,
+   "story": ["A fine rhodium-plated chain set with round American Diamond solitaires and little four-stone clovers in turn, closing with a lobster clasp and extender."]
+  },
+  {
+   "id": "DSC00029",
+   "t": "Pavé Twist Line Bracelet",
+   "co": "wristwear",
+   "addedAt": "2026-12-02",
+   "type": "Bracelet",
+   "plating": ["Rhodium"],
+   "stone": ["American Diamond"],
+   "setting": ["Pavé"],
+   "also": ["DSC00031"],
+   "px": 1254,
+   "story": ["A rhodium-plated line of round American Diamonds set in a twisting double row, like a rope, with a box clasp."]
+  },
+  {
+   "id": "DSC00034",
+   "t": "Marquise Wheat Line Bracelet",
+   "co": "wristwear",
+   "addedAt": "2026-12-02",
+   "type": "Bracelet",
+   "plating": ["Rhodium"],
+   "stone": ["American Diamond"],
+   "setting": ["Pavé"],
+   "px": 1254,
+   "story": ["A rhodium-plated line of marquise American Diamonds set in pairs, like an ear of wheat, with a pavé box clasp."]
   }
  ],
  "held": {
