@@ -3587,6 +3587,22 @@
    "setting": ["Pavé"],
    "px": 1254,
    "story": ["A rhodium-plated line of marquise American Diamonds set in pairs, like an ear of wheat, with a pavé box clasp."]
+  },
+  {
+   "id": "DSC00163",
+   "t": "Gold Flower Jali Bangle Pair",
+   "co": "wristwear", "addedAt": "2026-12-09",
+   "type": "Bangle", "plating": ["Gold"], "stone": [], "setting": [],
+   "px": 1254, "story": ["A pair of gold-plated bangles cut right through in a band of flowers, open jali work between smooth polished edges."],
+   "also": ["DSC00164"]
+  },
+  {
+   "id": "DSC00165",
+   "t": "Matte Faceted Bangle Pair",
+   "co": "wristwear", "addedAt": "2026-12-09",
+   "type": "Bangle", "plating": ["Gold"], "stone": ["American Diamond"], "setting": [],
+   "px": 1254, "story": ["A pair of matte gold-plated bangles faceted all the way round, with a single American Diamond set in each diamond-shaped facet."],
+   "also": ["DSC00166"]
   }
  ],
  "held": {

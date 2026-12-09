@@ -350,6 +350,10 @@ The POS both houses share is **taheri-shop** (`~/Projects/taheri-shop`); read it
     checked free): six rhodium-plated American Diamond bracelets in Wristwear → Bracelets, one per folder with its other photos in
     `also` — except folder 5's DSC00034, a marquise wheat line that is not the round-stone twist of 00029/00031, made its own piece
     (Marquise Wheat Line Bracelet). Each was checked against the catalogue's nearest look-alike: none repeats a piece.
+  - **Bangle pairs of 2026-12-09** (the owner's Drive folder "Gold plated Bangles" / "matte bangles", retouched 1254² PNGs on the maroon
+    cloth, DSC00163–66 checked free; uploaded with upload.php `to=local`): Gold Flower Jali Bangle Pair (00163, `also` 00164) and Matte
+    Faceted Bangle Pair (00165, `also` 00166; one American Diamond per facet, not Faceted Pavé Bar's pavé bars) in Wristwear → Bangles &
+    Cuffs, named off the photo (the owner may rename). Scored and embedded on gemstrack-pos.
   - **Rings from Gemini renders (2026-09-23):** six renders in taheri-shop `output/imagegen/mina-catalogue-2026-09-23/`
     (its `final-manifest.json` names each source photo) → `ring-0N-….jpg`, **each its own piece** — three looked like
     Shopify rings (Ruby Wishbone, Azzura, Emerald Double Halo) and the owner said they are not the same.
