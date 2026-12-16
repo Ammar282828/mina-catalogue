@@ -354,6 +354,15 @@ The POS both houses share is **taheri-shop** (`~/Projects/taheri-shop`); read it
     cloth, DSC00163–66 checked free; uploaded with upload.php `to=local`): Gold Flower Jali Bangle Pair (00163, `also` 00164) and Matte
     Faceted Bangle Pair (00165, `also` 00166; one American Diamond per facet, not Faceted Pavé Bar's pavé bars) in Wristwear → Bangles &
     Cuffs, named off the photo (the owner may rename). Scored and embedded on gemstrack-pos.
+  - **Shoot of 2026-12-16** (the owner's Drive folder: "every folder is one item", "every photo is one item (either mens bands or just
+    locket)", and `records-and-previews.zip`, whose weights.csv read no weight; retouched 1254² PNGs, IMG_9069–9118, checked free; uploaded
+    with upload.php `to=local`). The three "existing" folders are box photos of pieces already here, now each piece's lead through `heroes`:
+    Double-Row Pavé Hinged Bangle (09663 ← IMG_9069) and Pavé Heart Knot Bangle (09664 ← IMG_9070), both shown with a matching ring, and Ruby
+    Channel Bangle and Ring Set (09982 ← IMG_9071, whose old photo showed only the bangle). New: three Bangle & Ring Sets (Trefoil Pavé Rail,
+    Triangle-Cut Pavé, Ruby Oval Halo Link), a Rainbow Clover Pavé Bangle (rhodium), three women's rings in Rings & Bands, four Lockets and
+    sixteen Men's Rings (rhodium bands; two sapphire signets, mirror images, kept apart as the folder said). Named off the photo. **The
+    lockets' calligraphy was not read** beyond the Allah of IMG_9099; IMG_9097 resembles the AI-drawn Calligraphy Coin Oval Halo Locket
+    (lk-12) but has a two-row halo, so it is its own piece until the owner says.
   - **Rings from Gemini renders (2026-09-23):** six renders in taheri-shop `output/imagegen/mina-catalogue-2026-09-23/`
     (its `final-manifest.json` names each source photo) → `ring-0N-….jpg`, **each its own piece** — three looked like
     Shopify rings (Ruby Wishbone, Azzura, Emerald Double Halo) and the owner said they are not the same.
